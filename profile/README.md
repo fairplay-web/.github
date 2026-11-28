@@ -23,7 +23,9 @@ Fairplay는 대학 내 팀 프로젝트의 무임승차 문제에서 출발했�
 
 작업의 예상 투입시간과 담당 비율로 완료 작업량을 계산합니다. 실제로 측정한 근무 시간을 뜻하지 않습니다. 리포트는 완료 작업량에 따른 작업 점수와 중간·최종 동료 평가를 관리자가 정한 공통 비율로 합산합니다.
 
-관리자가 리포트를 공개하면 팀원은 본인의 100점 만점 종합점수와 산정 근거를 확인합니다. 팀원별 작업량 분포와 개인 점수의 공개 범위는 구분합니다. AI 피드백은 산출물 보완을 위한 선택 기능이며, 작업 완료의 필수 조건이나 기여 점수 산정 항목으로 사용하지 않습니다.
+관리자가 리포트를 공개하면 일반 팀원은 본인의 100점 만점 종합점수·산정 근거와 팀 전체 작업량 분포를 확인합니다. 관리자는 스페이스 내 전체 팀원의 점수와 산정 근거를 확인할 수 있습니다. 다른 팀원의 점수와 동료 평가 상세는 일반 팀원에게 공개하지 않습니다.
+
+AI 피드백은 산출물 보완을 위한 선택 기능이며, 작업 완료의 필수 조건이나 기여 점수 산정 항목으로 사용하지 않습니다.
 
 ![개인 종합점수와 평가 비중, 항목별 반영 점수를 확인하는 기여도 리포트](https://raw.githubusercontent.com/fairplay-web/fairplay-fe/main/docs/images/contribution-report.webp)
 
@@ -48,16 +50,19 @@ Fairplay는 대학 내 팀 프로젝트의 무임승차 문제에서 출발했�
 
 ## 시스템 아키텍처
 
-
 ```mermaid
 flowchart TD
-    Web["React 웹 앱"] -->|"세션 쿠키 · CSRF"| API["Spring Boot REST API"]
+    subgraph Backend["Spring Boot 애플리케이션"]
+        API["REST API"]
+        Workers["AI 검토 · 자료 색인 워커"]
+    end
+    Web["React 웹 앱"] -->|"세션 쿠키 · CSRF"| API
     Web -->|"로그인 팝업"| Google["Google OAuth"]
     API -->|"인증 코드 교환 · 검증"| Google
     API --> DB[("PostgreSQL · pgvector")]
     API --> Files["비공개 파일 저장소"]
     API -->|"질문 · 검색 · 답변"| Model["OpenAI API"]
-    Workers["AI 검토 · 자료 색인 워커"] <-->|"요청 · 결과"| DB
+    Workers <-->|"요청 · 결과"| DB
     Workers -->|"원본 읽기"| Files
     Workers -->|"검토 · 임베딩"| Model
 ```
