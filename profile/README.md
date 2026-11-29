@@ -96,6 +96,6 @@ flowchart TD
 
 | 이름 | GitHub |
 | --- | --- |
-| isjuny0 | [@isjuny0](https://github.com/isjuny0) |
+| 김준영 | [@isjuny0](https://github.com/isjuny0) |
 | 김영진 | [@dudwls0918](https://github.com/dudwls0918) |
 | 박선우 | [@sgismine](https://github.com/sgismine) |
