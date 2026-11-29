@@ -4,7 +4,7 @@
 
 Fairplay는 대학 내 팀 프로젝트의 무임승차 문제에서 출발했습니다. 프로젝트 공간(스페이스)에서 팀과 평가 일정을 함께 관리합니다. 팀원은 작업을 나누고 수행 설명과 결과물을 남깁니다. 관리자는 작업 기록과 동료 평가를 함께 살펴 프로젝트 진행 상황과 개인별 기여도를 확인합니다.
 
-[서비스 미리보기](https://fairplay-fe.vercel.app/preview) · [사용자 가이드](https://fairplay-fe.vercel.app/preview/exhibition) · [프론트엔드](https://github.com/fairplay-web/fairplay-fe) · [백엔드](https://github.com/fairplay-web/fairplay-be)
+[서비스 미리보기](https://fairplay-fe.vercel.app/preview) · [프론트엔드](https://github.com/fairplay-web/fairplay-fe) · [백엔드](https://github.com/fairplay-web/fairplay-be)
 
 ![작업 보드에서 상태별 작업과 담당자, 마감일을 확인하는 화면](https://raw.githubusercontent.com/fairplay-web/fairplay-fe/main/docs/images/task-board.webp)
 
@@ -16,7 +16,7 @@ Fairplay는 대학 내 팀 프로젝트의 무임승차 문제에서 출발했�
 | 작업과 결과물 | 예상 시간과 담당 비율을 정하고, 수행 설명과 결과물을 기록합니다. 보드·목록·타임라인에서 진행 상황을 확인합니다. |
 | 협업 기록 | 팀 자료, 회의록, 일정과 공지로 프로젝트에 필요한 정보를 공유합니다. |
 | 동료 평가와 리포트 | 중간·최종 동료 평가와 완료 작업량을 반영한 개인 종합점수, 계산 근거와 팀 작업량 분포를 확인합니다. |
-| 완료 전 AI 피드백 | 작업 설명과 결과물을 바탕으로 문제·선택적인 개선 제안·확인하지 못한 내용와 연결된 근거를 확인합니다. |
+| 완료 전 AI 피드백 | 작업 설명과 결과물을 바탕으로 문제·선택적인 개선 제안·확인하지 못한 내용과 연결된 근거를 확인합니다. |
 | 팀 자료 검색 | 등록한 자료에 자연어로 질문하고 답변과 인용 원문의 위치를 함께 확인합니다. |
 
 ### 기여도는 어떻게 확인하나요?
@@ -86,7 +86,7 @@ flowchart TD
 
 | 저장소 | 담당 범위와 문서 |
 | --- | --- |
-| [fairplay-fe](https://github.com/fairplay-web/fairplay-fe) | 웹 화면, 미리보기와 사용자 가이드. 실행·테스트·배포 및 화면별 연동 안내 |
+| [fairplay-fe](https://github.com/fairplay-web/fairplay-fe) | 웹 화면과 미리보기. 실행·테스트·배포 및 화면별 연동 안내 |
 | [fairplay-be](https://github.com/fairplay-web/fairplay-be) | REST API, 인증·권한, 작업·평가·리포트와 AI 처리. 실행·테스트·운영 및 API·도메인 계약 |
 | [.github](https://github.com/fairplay-web/.github) | 프로젝트 공통 소개. 이 페이지는 `profile/README.md`에서 관리합니다. |
 
