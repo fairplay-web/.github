@@ -90,7 +90,6 @@ flowchart TD
 | [fairplay-be](https://github.com/fairplay-web/fairplay-be) | REST API, 인증·권한, 작업·평가·리포트와 AI 처리. 실행·테스트·운영 및 API·도메인 계약 |
 | [.github](https://github.com/fairplay-web/.github) | 프로젝트 공통 소개. 이 페이지는 `profile/README.md`에서 관리합니다. |
 
-서비스의 기술적 문제 해결 과정과 개인별 담당 경험은 별도 포트폴리오에서 다룹니다.
 
 ## 팀
 
